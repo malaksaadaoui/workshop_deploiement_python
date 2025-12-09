@@ -1,0 +1,28 @@
+{
+    "servers": {
+        "say_hello":{
+            "type": "stdio",
+            "command": "uv",
+            "args": [
+                "run",
+                "main.py"
+            ]
+    },
+        "addition":{
+            "type": "stdio",
+            "command": "uv",
+            "args": [
+                "run",
+                "calculator.py"
+            ]
+    },
+        "flights_server":{
+            "type": "stdio",
+            "command": "uv",
+            "args": [
+                "run",
+                "flights_server.py"
+            ]
+    }
+}
+}
